@@ -1,0 +1,6534 @@
+{
+ "categories": [
+  "Ropa · Colección W",
+  "Ropa · Colección P",
+  "Termos",
+  "Bolsas",
+  "Gorras",
+  "Libretas"
+ ],
+ "products": [
+  {
+   "id": "polo-camping",
+   "name": "Polo Camping",
+   "category": "Ropa · Colección W",
+   "image": "img/polo-camping.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 348.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 278.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 228.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Rey",
+     "img": "img/polo-camping-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/polo-camping-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Bandera",
+     "img": "img/polo-camping-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/polo-camping-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/polo-camping-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/polo-camping-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/polo-camping-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 0,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-mesh",
+   "name": "Polo Mesh",
+   "category": "Ropa · Colección W",
+   "image": "img/polo-mesh.jpg",
+   "composition": "88% poliéster 12% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 474.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 379.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 310.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Rey",
+     "img": "img/polo-mesh-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/polo-mesh-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Olivo",
+     "img": "img/polo-mesh-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/polo-mesh-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/polo-mesh-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/polo-mesh-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 1,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-breeze",
+   "name": "Polo Breeze",
+   "category": "Ropa · Colección W",
+   "image": "img/polo-breeze.jpg",
+   "composition": "88% nylon 12% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 435.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 348.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 285.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/polo-breeze-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Cielo",
+     "img": "img/polo-breeze-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/polo-breeze-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Plata",
+     "img": "img/polo-breeze-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/polo-breeze-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/polo-breeze-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Lila",
+     "img": "img/polo-breeze-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Palo De Rosa",
+     "img": "img/polo-breeze-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/polo-breeze-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Claro",
+     "img": "img/polo-breeze-c10.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 2,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "sorona-regular",
+   "name": "Sorona Regular",
+   "category": "Ropa · Colección W",
+   "image": "img/sorona-regular.jpg",
+   "composition": "73% algodón 27% poliéster sorona",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 319.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 255.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 209.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/sorona-regular-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Olivo",
+     "img": "img/sorona-regular-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/sorona-regular-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/sorona-regular-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 3,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "sorona-oversize",
+   "name": "Sorona Oversize",
+   "category": "Ropa · Colección W",
+   "image": "img/sorona-oversize.jpg",
+   "composition": "73% algodón 27% poliéster sorona",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 426.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 341.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 279.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Gris Plata",
+     "img": "img/sorona-oversize-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kaki",
+     "img": "img/sorona-oversize-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/sorona-oversize-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/sorona-oversize-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 4,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "over-washed",
+   "name": "Over Washed",
+   "category": "Ropa · Colección W",
+   "image": "img/over-washed.jpg",
+   "composition": "100% algodón",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 573.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 458.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 375.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro deslavado",
+     "img": "img/over-washed-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino deslavado",
+     "img": "img/over-washed-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 5,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "over-stretch",
+   "name": "Over Stretch",
+   "category": "Ropa · Colección W",
+   "image": "img/over-stretch.jpg",
+   "composition": "53% algodón 47% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 417.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 333.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 273.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/over-stretch-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Cielo",
+     "img": "img/over-stretch-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/over-stretch-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/over-stretch-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/over-stretch-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo Vino",
+     "img": "img/over-stretch-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Café",
+     "img": "img/over-stretch-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Olivo",
+     "img": "img/over-stretch-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 6,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "cr-nylon",
+   "name": "CR Nylon",
+   "category": "Ropa · Colección W",
+   "image": "img/cr-nylon.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 327.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 262.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 214.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/cr-nylon-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/cr-nylon-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/cr-nylon-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/cr-nylon-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/cr-nylon-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Palo De Rosa",
+     "img": "img/cr-nylon-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Olivo",
+     "img": "img/cr-nylon-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 7,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "jersey-soccer",
+   "name": "Jersey Soccer",
+   "category": "Ropa · Colección W",
+   "image": "img/jersey-soccer.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 225.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 180.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 147.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/jersey-soccer-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/jersey-soccer-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/jersey-soccer-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/jersey-soccer-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/jersey-soccer-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/jersey-soccer-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Bandera",
+     "img": "img/jersey-soccer-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Bandera /Blanco",
+     "img": "img/jersey-soccer-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 8,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-beisbol",
+   "name": "Camisa Beisbol",
+   "category": "Ropa · Colección W",
+   "image": "img/camisa-beisbol.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 330.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 264.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 216.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Rey",
+     "img": "img/camisa-beisbol-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/camisa-beisbol-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Trébol",
+     "img": "img/camisa-beisbol-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/camisa-beisbol-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/camisa-beisbol-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Jaspe",
+     "img": "img/camisa-beisbol-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/camisa-beisbol-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 9,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-futbol-americano",
+   "name": "Playera Futbol Americano",
+   "category": "Ropa · Colección W",
+   "image": "img/playera-futbol-americano.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 330.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 264.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 216.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/playera-futbol-americano-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/playera-futbol-americano-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/playera-futbol-americano-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Claro",
+     "img": "img/playera-futbol-americano-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/playera-futbol-americano-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/playera-futbol-americano-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Bandera",
+     "img": "img/playera-futbol-americano-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 10,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-pescadora",
+   "name": "Camisa Pescadora",
+   "category": "Ropa · Colección W",
+   "image": "img/camisa-pescadora.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 903.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 722.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 591.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Kaki",
+     "img": "img/camisa-pescadora-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/camisa-pescadora-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Claro",
+     "img": "img/camisa-pescadora-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/camisa-pescadora-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/camisa-pescadora-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Cielo",
+     "img": "img/camisa-pescadora-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/camisa-pescadora-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/camisa-pescadora-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/camisa-pescadora-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Olivo",
+     "img": "img/camisa-pescadora-c10.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 11,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "upants",
+   "name": "UPants",
+   "category": "Ropa · Colección W",
+   "image": "img/upants.jpg",
+   "composition": "90% nylon 10% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 755.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 604.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 494.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/upants-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kaki",
+     "img": "img/upants-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/upants-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/upants-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 12,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "flece-jacket",
+   "name": "Fleece Jacket",
+   "category": "Ropa · Colección W",
+   "image": "img/flece-jacket.jpg",
+   "composition": "90% poliéster 10% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 520.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 416.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 340.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/flece-jacket-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Perla",
+     "img": "img/flece-jacket-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Beige",
+     "img": "img/flece-jacket-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/flece-jacket-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Bandera",
+     "img": "img/flece-jacket-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 13,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chamarra-universitaria",
+   "name": "Chamarra Universitaria",
+   "category": "Ropa · Colección W",
+   "image": "img/chamarra-universitaria.jpg",
+   "composition": "95% poliéster 5% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 798.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 638.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 522.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/chamarra-universitaria-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/chamarra-universitaria-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/chamarra-universitaria-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/chamarra-universitaria-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Tinto",
+     "img": "img/chamarra-universitaria-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Bandera",
+     "img": "img/chamarra-universitaria-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 14,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chaleco-nylon",
+   "name": "Chaleco Nylon",
+   "category": "Ropa · Colección W",
+   "image": "img/chaleco-nylon.jpg",
+   "composition": "100% nylon",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 662.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 530.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 433.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/chaleco-nylon-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/chaleco-nylon-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/chaleco-nylon-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 15,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chamarra-nylon",
+   "name": "Chamarra Nylon",
+   "category": "Ropa · Colección W",
+   "image": "img/chamarra-nylon.jpg",
+   "composition": "100% nylon",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 899.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 719.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 588.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Marino",
+     "img": "img/chamarra-nylon-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/chamarra-nylon-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris Carbón",
+     "img": "img/chamarra-nylon-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 16,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "rompevientos-ligero",
+   "name": "Rompevientos Ligero",
+   "category": "Ropa · Colección W",
+   "image": "img/rompevientos-ligero.jpg",
+   "composition": "100% nylon",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 576.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 461.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 377.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Gris Carbón",
+     "img": "img/rompevientos-ligero-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/rompevientos-ligero-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/rompevientos-ligero-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/rompevientos-ligero-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Fluor",
+     "img": "img/rompevientos-ligero-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Olivo",
+     "img": "img/rompevientos-ligero-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 17,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "rompevientos-reflejante",
+   "name": "Rompevientos Reflejante",
+   "category": "Ropa · Colección W",
+   "image": "img/rompevientos-reflejante.jpg",
+   "composition": "100% nylon",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 800.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 640.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 523.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/rompevientos-reflejante-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 18,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "rompevientos-nacional",
+   "name": "Rompevientos Nacional",
+   "category": "Ropa · Colección W",
+   "image": "img/rompevientos-nacional.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 787.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 629.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 515.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul Rey",
+     "img": "img/rompevientos-nacional-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Marino",
+     "img": "img/rompevientos-nacional-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Cobalto",
+     "img": "img/rompevientos-nacional-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/rompevientos-nacional-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/rompevientos-nacional-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde Cactus",
+     "img": "img/rompevientos-nacional-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 19,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-pescadora-manga-corta",
+   "name": "Camisa Pescadora Manga Corta",
+   "category": "Ropa · Colección W",
+   "image": "img/camisa-pescadora-manga-corta.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 440.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 352.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 288.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/camisa-pescadora-manga-corta-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/camisa-pescadora-manga-corta-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/camisa-pescadora-manga-corta-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 20,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-dryfit",
+   "name": "Playera Dryfit",
+   "category": "Ropa · Colección W",
+   "image": "img/playera-dryfit.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 85.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 68.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 56.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/playera-dryfit-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/playera-dryfit-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 21,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p6000",
+   "name": "Polo P6000",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p6000.jpg",
+   "composition": "50% algodón 50% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 376.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 301.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 246.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "img": "img/polo-p6000-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Heather Black",
+     "img": "img/polo-p6000-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/polo-p6000-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Heather Navy",
+     "img": "img/polo-p6000-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Sport Gray",
+     "img": "img/polo-p6000-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/polo-p6000-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Light Blue",
+     "img": "img/polo-p6000-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Turquoise",
+     "img": "img/polo-p6000-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coastal Blue",
+     "img": "img/polo-p6000-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/polo-p6000-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/polo-p6000-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Purple",
+     "img": "img/polo-p6000-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pink",
+     "img": "img/polo-p6000-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fuchsia",
+     "img": "img/polo-p6000-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Header Burgundy",
+     "img": "img/polo-p6000-c15.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Marron",
+     "img": "img/polo-p6000-c16.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/polo-p6000-c17.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Orange",
+     "img": "img/polo-p6000-c18.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Yellow Haze",
+     "img": "img/polo-p6000-c19.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kelly Green",
+     "img": "img/polo-p6000-c20.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 22,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p6000l",
+   "name": "Polo P6000L",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p6000l.jpg",
+   "composition": "50% algodón 50% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 478.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 382.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 313.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White",
+     "img": "img/polo-p6000l-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Sport Gray",
+     "img": "img/polo-p6000l-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal Blue",
+     "img": "img/polo-p6000l-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy Blue",
+     "img": "img/polo-p6000l-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kelly Green",
+     "img": "img/polo-p6000l-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/polo-p6000l-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/polo-p6000l-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 23,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p7000",
+   "name": "Polo P7000",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p7000.jpg",
+   "composition": "50% algodón 50% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 438.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 351.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 287.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "img": "img/polo-p7000-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Grey",
+     "img": "img/polo-p7000-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/polo-p7000-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coral Red",
+     "img": "img/polo-p7000-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Purple",
+     "img": "img/polo-p7000-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/polo-p7000-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/polo-p7000-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Electric Blue",
+     "img": "img/polo-p7000-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Turquose",
+     "img": "img/polo-p7000-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Cobalt",
+     "img": "img/polo-p7000-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kelly Green",
+     "img": "img/polo-p7000-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Yellow",
+     "img": "img/polo-p7000-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fluor Pink",
+     "img": "img/polo-p7000-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fluor Yellow",
+     "img": "img/polo-p7000-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fluor Green",
+     "img": "img/polo-p7000-c15.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 24,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p9000",
+   "name": "Polo P9000",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p9000.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 474.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 379.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 310.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White",
+     "img": "img/polo-p9000-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/polo-p9000-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/polo-p9000-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/polo-p9000-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Cobalt",
+     "img": "img/polo-p9000-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/polo-p9000-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green Mx",
+     "img": "img/polo-p9000-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Olive",
+     "img": "img/polo-p9000-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Cool Yellow",
+     "img": "img/polo-p9000-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Orange",
+     "img": "img/polo-p9000-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Scarlet Red",
+     "img": "img/polo-p9000-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Maroon",
+     "img": "img/polo-p9000-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Heather Navy",
+     "img": "img/polo-p9000-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Heather Royal",
+     "img": "img/polo-p9000-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Oxford",
+     "img": "img/polo-p9000-c15.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Aqua",
+     "img": "img/polo-p9000-c16.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Cotton Pink",
+     "img": "img/polo-p9000-c17.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 25,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p9000l",
+   "name": "Polo P9000L",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p9000l.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 555.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 444.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 363.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White",
+     "img": "img/polo-p9000l-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/polo-p9000l-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/polo-p9000l-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Oxford",
+     "img": "img/polo-p9000l-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/polo-p9000l-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/polo-p9000l-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 26,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p9010",
+   "name": "Polo P9010",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p9010.jpg",
+   "composition": "94.5% poliéster 5.5% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 479.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 383.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 314.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Red",
+     "img": "img/polo-p9010-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/polo-p9010-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Cobalt",
+     "img": "img/polo-p9010-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/polo-p9010-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Purple",
+     "img": "img/polo-p9010-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Sunset Pink",
+     "img": "img/polo-p9010-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Lavender",
+     "img": "img/polo-p9010-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Light Olive",
+     "img": "img/polo-p9010-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Mineral Green",
+     "img": "img/polo-p9010-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green Mx",
+     "img": "img/polo-p9010-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/polo-p9010-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/polo-p9010-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/polo-p9010-c13.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 27,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "polo-p9020u",
+   "name": "Polo P9020U",
+   "category": "Ropa · Colección P",
+   "image": "img/polo-p9020u.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 367.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 294.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 240.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White/Gray",
+     "img": "img/polo-p9020u-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black/Gray",
+     "img": "img/polo-p9020u-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pink/Gray",
+     "img": "img/polo-p9020u-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red/Gray",
+     "img": "img/polo-p9020u-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Oxford/Black",
+     "img": "img/polo-p9020u-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blue/Gray",
+     "img": "img/polo-p9020u-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy/Gray",
+     "img": "img/polo-p9020u-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green/Gray",
+     "img": "img/polo-p9020u-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/polo-p9020u-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/polo-p9020u-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/polo-p9020u-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blue",
+     "img": "img/polo-p9020u-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/polo-p9020u-c13.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 28,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p4100",
+   "name": "Playera P4100",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p4100.jpg",
+   "composition": "90% algodón 10% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 161.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 129.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 106.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Maroon",
+     "img": "img/playera-p4100-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Mocha",
+     "img": "img/playera-p4100-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Desert Khaki",
+     "img": "img/playera-p4100-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Natural",
+     "img": "img/playera-p4100-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Canary",
+     "img": "img/playera-p4100-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Orange",
+     "img": "img/playera-p4100-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/playera-p4100-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pink",
+     "img": "img/playera-p4100-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Dusty Pink",
+     "img": "img/playera-p4100-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fuchsia",
+     "img": "img/playera-p4100-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coral",
+     "img": "img/playera-p4100-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Purple",
+     "img": "img/playera-p4100-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p4100-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p4100-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pacific Blue",
+     "img": "img/playera-p4100-c15.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Island Reef",
+     "img": "img/playera-p4100-c16.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kelly Green",
+     "img": "img/playera-p4100-c17.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Military Green",
+     "img": "img/playera-p4100-c18.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/playera-p4100-c19.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Grey Ash",
+     "img": "img/playera-p4100-c20.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Sport Grey",
+     "img": "img/playera-p4100-c21.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/playera-p4100-c22.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/playera-p4100-c23.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 29,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p4100uls",
+   "name": "Playera P4100ULS",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p4100uls.jpg",
+   "composition": "90% algodón 10% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 233.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 186.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 153.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Sport Gray",
+     "img": "img/playera-p4100uls-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/playera-p4100uls-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/playera-p4100uls-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p4100uls-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p4100uls-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Safety Green",
+     "img": "img/playera-p4100uls-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Safety Orange",
+     "img": "img/playera-p4100uls-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/playera-p4100uls-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 30,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p4100n-infantil",
+   "name": "Playera P4100N (Infantil)",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p4100n-infantil.jpg",
+   "composition": "90% algodón 10% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 117.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 93.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 76.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Natural",
+     "img": "img/playera-p4100n-infantil-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Canary",
+     "img": "img/playera-p4100n-infantil-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Orange",
+     "img": "img/playera-p4100n-infantil-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/playera-p4100n-infantil-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pink",
+     "img": "img/playera-p4100n-infantil-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Dusty Pink",
+     "img": "img/playera-p4100n-infantil-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fuchsia",
+     "img": "img/playera-p4100n-infantil-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coral",
+     "img": "img/playera-p4100n-infantil-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Purple",
+     "img": "img/playera-p4100n-infantil-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p4100n-infantil-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p4100n-infantil-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pacific Blue",
+     "img": "img/playera-p4100n-infantil-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Island Reef",
+     "img": "img/playera-p4100n-infantil-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kelly Green",
+     "img": "img/playera-p4100n-infantil-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/playera-p4100n-infantil-c15.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/playera-p4100n-infantil-c16.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Sport Grey",
+     "img": "img/playera-p4100n-infantil-c17.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 31,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p9500",
+   "name": "Playera P9500",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p9500.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 253.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 202.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 166.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White",
+     "img": "img/playera-p9500-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fuchsia",
+     "img": "img/playera-p9500-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coral Red",
+     "img": "img/playera-p9500-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/playera-p9500-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Black",
+     "img": "img/playera-p9500-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/playera-p9500-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p9500-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p9500-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Electric Blue",
+     "img": "img/playera-p9500-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Grey Blue",
+     "img": "img/playera-p9500-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Flour Orange",
+     "img": "img/playera-p9500-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Flour Yellow",
+     "img": "img/playera-p9500-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Flour Lime",
+     "img": "img/playera-p9500-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Irish Green",
+     "img": "img/playera-p9500-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Laurel",
+     "img": "img/playera-p9500-c15.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green Mx",
+     "img": "img/playera-p9500-c16.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 32,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p9500n-infantil",
+   "name": "Playera P9500N (Infantil)",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p9500n-infantil.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 190.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 152.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 124.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "img": "img/playera-p9500n-infantil-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/playera-p9500n-infantil-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/playera-p9500n-infantil-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/playera-p9500n-infantil-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coral Red",
+     "img": "img/playera-p9500n-infantil-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fuchsia",
+     "img": "img/playera-p9500n-infantil-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p9500n-infantil-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p9500n-infantil-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Grey",
+     "img": "img/playera-p9500n-infantil-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Electric",
+     "img": "img/playera-p9500n-infantil-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Laurel",
+     "img": "img/playera-p9500n-infantil-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green Mx",
+     "img": "img/playera-p9500n-infantil-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Irish Green",
+     "img": "img/playera-p9500n-infantil-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fluor",
+     "img": "img/playera-p9500n-infantil-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fluor",
+     "img": "img/playera-p9500n-infantil-c15.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fluor",
+     "img": "img/playera-p9500n-infantil-c16.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 33,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p9600u",
+   "name": "Playera P9600U",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p9600u.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 287.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 229.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 188.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "img": "img/playera-p9600u-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/playera-p9600u-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Grey",
+     "img": "img/playera-p9600u-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/playera-p9600u-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Red",
+     "img": "img/playera-p9600u-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Paprika",
+     "img": "img/playera-p9600u-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Brown",
+     "img": "img/playera-p9600u-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green Mx",
+     "img": "img/playera-p9600u-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p9600u-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p9600u-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Cobalt",
+     "img": "img/playera-p9600u-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal/ Gray",
+     "img": "img/playera-p9600u-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Brown/ Gray",
+     "img": "img/playera-p9600u-c13.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 34,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p9700",
+   "name": "Playera P9700",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p9700.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 258.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 207.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 169.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "img": "img/playera-p9700-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Charcoal",
+     "img": "img/playera-p9700-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "White",
+     "img": "img/playera-p9700-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Irish Green",
+     "img": "img/playera-p9700-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Green Mx",
+     "img": "img/playera-p9700-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Navy",
+     "img": "img/playera-p9700-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Deep Blue",
+     "img": "img/playera-p9700-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Royal",
+     "img": "img/playera-p9700-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Heather Royal Blue",
+     "img": "img/playera-p9700-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Heather Navy",
+     "img": "img/playera-p9700-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Coral Red",
+     "img": "img/playera-p9700-c11.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 35,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p40000",
+   "name": "Playera P40000",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p40000.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 150.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 120.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 98.0
+    }
+   ],
+   "colors": [],
+   "order": 36,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "playera-p40000-2",
+   "name": "Playera P40000N (Infantil)",
+   "category": "Ropa · Colección P",
+   "image": "img/playera-p40000-2.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 150.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 120.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 98.0
+    }
+   ],
+   "colors": [],
+   "order": 37,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60000",
+   "name": "Camisa P60000",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60000.jpg",
+   "composition": "50% algodón 50% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 768.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 614.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 503.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White (Blanco)",
+     "img": "",
+     "hex": "#ffffff"
+    },
+    {
+     "name": "Light Blue (Azul Cielo)",
+     "img": "",
+     "hex": "#8fb8c9"
+    },
+    {
+     "name": "Coastal Blue (Azul Celeste)",
+     "img": "",
+     "hex": "#4f7f9c"
+    },
+    {
+     "name": "Khaki (Caqui)",
+     "img": "",
+     "hex": "#8a7a5c"
+    },
+    {
+     "name": "Red (Rojo)",
+     "img": "",
+     "hex": "#d7262b"
+    },
+    {
+     "name": "Maroon (Marrón)",
+     "img": "",
+     "hex": "#6b1d22"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#14354f"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 38,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60000l",
+   "name": "Camisa P60000L",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60000l.jpg",
+   "composition": "50% algodón 50% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 872.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 698.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 571.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White (Blanco)",
+     "img": "",
+     "hex": "#ffffff"
+    },
+    {
+     "name": "Light Blue (Azul Cielo)",
+     "img": "",
+     "hex": "#8fb8c9"
+    },
+    {
+     "name": "Coastal Blue (Azul Celeste)",
+     "img": "",
+     "hex": "#4f7f9c"
+    },
+    {
+     "name": "Khaki (Caqui)",
+     "img": "",
+     "hex": "#8a7a5c"
+    },
+    {
+     "name": "Red (Rojo)",
+     "img": "",
+     "hex": "#d7262b"
+    },
+    {
+     "name": "Maroon (Marrón)",
+     "img": "",
+     "hex": "#6b1d22"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#14354f"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 39,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60010",
+   "name": "Camisa P60010",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60010.jpg",
+   "composition": "60% algodón 40% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 726.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 581.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 475.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White Oxford (Blanco Oxford)",
+     "img": "",
+     "hex": "#ffffff"
+    },
+    {
+     "name": "Pink Oxford (Rosa Oxford)",
+     "img": "",
+     "hex": "#c98aa3"
+    },
+    {
+     "name": "Navy Blue Oxford (Azul Marino Oxford)",
+     "img": "",
+     "hex": "#6b7f91"
+    },
+    {
+     "name": "Black Oxford (Negro Oxford)",
+     "img": "",
+     "hex": "#4a4a4a"
+    }
+   ],
+   "order": 40,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60010l",
+   "name": "Camisa P60010L",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60010l.jpg",
+   "composition": "60% algodón 40% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 823.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 658.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 538.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White Oxford (Blanco Oxford)",
+     "img": "",
+     "hex": "#ffffff"
+    },
+    {
+     "name": "Pink Oxford (Rosa Oxford)",
+     "img": "",
+     "hex": "#c98aa3"
+    },
+    {
+     "name": "Navy Blue Oxford (Azul Marino Oxford)",
+     "img": "",
+     "hex": "#6b7f91"
+    },
+    {
+     "name": "Black Oxford (Negro Oxford)",
+     "img": "",
+     "hex": "#4a4a4a"
+    }
+   ],
+   "order": 41,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60020",
+   "name": "Camisa P60020",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60020.jpg",
+   "composition": "55% algodón 45% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 727.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 582.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 476.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Plaid Royal Blue (Cuadros Azul Rey)",
+     "img": "",
+     "hex": "#4a5fa8"
+    },
+    {
+     "name": "Plaid Coral (Cuadros Coral)",
+     "img": "",
+     "hex": "#ef6d7a"
+    },
+    {
+     "name": "Navy Blue Stripes (Rayas Azul Marino)",
+     "img": "",
+     "hex": "#5d6290"
+    },
+    {
+     "name": "Light Blue Stripes (Rayas Azul Cielo)",
+     "img": "",
+     "hex": "#8cc9e0"
+    },
+    {
+     "name": "Mint Stripes (Rayas Menta)",
+     "img": "",
+     "hex": "#9fd9cf"
+    },
+    {
+     "name": "Pink Stripes (Rayas Rosa)",
+     "img": "",
+     "hex": "#efb6cf"
+    }
+   ],
+   "order": 42,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60020l",
+   "name": "Camisa P60020L",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60020l.jpg",
+   "composition": "55% algodón 45% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 820.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 656.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 537.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Plaid Royal Blue (Cuadros Azul Rey)",
+     "img": "",
+     "hex": "#4a5fa8"
+    },
+    {
+     "name": "Plaid Coral (Cuadros Coral)",
+     "img": "",
+     "hex": "#ef6d7a"
+    },
+    {
+     "name": "Navy Blue Stripes (Rayas Azul Marino)",
+     "img": "",
+     "hex": "#5d6290"
+    },
+    {
+     "name": "Light Blue Stripes (Rayas Azul Cielo)",
+     "img": "",
+     "hex": "#8cc9e0"
+    },
+    {
+     "name": "Mint Stripes (Rayas Menta)",
+     "img": "",
+     "hex": "#9fd9cf"
+    },
+    {
+     "name": "Pink Stripes (Rayas Rosa)",
+     "img": "",
+     "hex": "#efb6cf"
+    }
+   ],
+   "order": 43,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60040",
+   "name": "Camisa P60040",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60040.jpg",
+   "composition": "96% algodón 4% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 724.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 579.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 474.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Plaid Light Blue (Cuadros Azul Cielo)",
+     "img": "",
+     "hex": "#6aaecb"
+    },
+    {
+     "name": "Plaid Pink (Cuadros Rosa)",
+     "img": "",
+     "hex": "#e6a6c4"
+    },
+    {
+     "name": "Plaid Orange (Cuadros Naranja)",
+     "img": "",
+     "hex": "#ee6a52"
+    },
+    {
+     "name": "Plaid Yellow - Navy Blue (Cuadros Amarillo - Azul Marino)",
+     "img": "",
+     "hex": "#8b93a8"
+    },
+    {
+     "name": "Plaid Navy Blue (Cuadros Azul Marino)",
+     "img": "",
+     "hex": "#4a4f7a"
+    }
+   ],
+   "order": 44,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p60040l",
+   "name": "Camisa P60040L",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p60040l.jpg",
+   "composition": "96% algodón 4% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 820.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 656.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 537.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Plaid Light Blue (Cuadros Azul Cielo)",
+     "img": "",
+     "hex": "#6aaecb"
+    },
+    {
+     "name": "Plaid Pink (Cuadros Rosa)",
+     "img": "",
+     "hex": "#e6a6c4"
+    },
+    {
+     "name": "Plaid Orange (Cuadros Naranja)",
+     "img": "",
+     "hex": "#ee6a52"
+    },
+    {
+     "name": "Plaid Yellow - Navy Blue (Cuadros Amarillo - Azul Marino)",
+     "img": "",
+     "hex": "#8b93a8"
+    },
+    {
+     "name": "Plaid Navy Blue (Cuadros Azul Marino)",
+     "img": "",
+     "hex": "#4a4f7a"
+    }
+   ],
+   "order": 45,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p65000",
+   "name": "Camisa P65000",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p65000.jpg",
+   "composition": "65% algodón 35% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 696.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 557.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 455.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Silver (Plata)",
+     "img": "",
+     "hex": "#7a7a7a"
+    },
+    {
+     "name": "Khaki (Caqui)",
+     "img": "",
+     "hex": "#8a7660"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#132a3c"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#3a3a3a"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 46,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p65000l",
+   "name": "Camisa P65000L",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p65000l.jpg",
+   "composition": "65% algodón 35% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 770.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 616.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 504.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Silver (Plata)",
+     "img": "",
+     "hex": "#7a7a7a"
+    },
+    {
+     "name": "Khaki (Caqui)",
+     "img": "",
+     "hex": "#8a7660"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#132a3c"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#3a3a3a"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 47,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "camisa-p71000",
+   "name": "Camisa P71000",
+   "category": "Ropa · Colección P",
+   "image": "img/camisa-p71000.jpg",
+   "composition": "86% poliéster 14% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": null
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": null
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": null
+    }
+   ],
+   "colors": [
+    {
+     "name": "White (Blanco)",
+     "img": "",
+     "hex": "#ffffff"
+    },
+    {
+     "name": "Natural (Natural)",
+     "img": "",
+     "hex": "#e2ddd0"
+    },
+    {
+     "name": "Beige (Beige)",
+     "img": "",
+     "hex": "#b9b19c"
+    },
+    {
+     "name": "Olive (Olivo)",
+     "img": "",
+     "hex": "#4f5131"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#141d33"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#333"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 48,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chaleco-p80000u",
+   "name": "Chaleco P80000U",
+   "category": "Ropa · Colección P",
+   "image": "img/chaleco-p80000u.jpg",
+   "composition": "100% nailon",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 802.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 641.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 525.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Olive (Olivo)",
+     "img": "",
+     "hex": "#5c6233"
+    },
+    {
+     "name": "Maroon (Marrón)",
+     "img": "",
+     "hex": "#6f1a22"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#0f3550"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#444"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 49,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chaleco-p80010u",
+   "name": "Chaleco P80010U",
+   "category": "Ropa · Colección P",
+   "image": "img/chaleco-p80010u.jpg",
+   "composition": "100% poliéster tricapa",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 887.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 710.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 581.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#14354f"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#444"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    },
+    {
+     "name": "Forest Green (Verde Bosque) · Nuevo",
+     "img": "",
+     "hex": "#55583a"
+    }
+   ],
+   "order": 50,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chaleco-p80020u",
+   "name": "Chaleco P80020U",
+   "category": "Ropa · Colección P",
+   "image": "img/chaleco-p80020u.jpg",
+   "composition": "100% poliéster tricapa",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 1101.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 881.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 720.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#14354f"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#444"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    },
+    {
+     "name": "Forest Green (Verde Bosque) · Nuevo",
+     "img": "",
+     "hex": "#55583a"
+    }
+   ],
+   "order": 51,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "chaleco-p81000ur",
+   "name": "Chaleco P81000UR",
+   "category": "Ropa · Colección P",
+   "image": "img/chaleco-p81000ur.jpg",
+   "composition": "100% poliéster reciclado tricapa",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 1524.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 1219.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 998.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#444"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 52,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "sudadera-p81010ur",
+   "name": "Sudadera P81010UR",
+   "category": "Ropa · Colección P",
+   "image": "img/sudadera-p81010ur.jpg",
+   "composition": "88% poliéster reciclado 12% elastano",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 2034.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 1627.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 1331.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#14354f"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#444"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 53,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "sudadera-p90000",
+   "name": "Sudadera P90000",
+   "category": "Ropa · Colección P",
+   "image": "img/sudadera-p90000.jpg",
+   "composition": "100% poliéster",
+   "includes": "1 bordado o DTF textil. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 553.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 442.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 362.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "White (Blanco)",
+     "img": "",
+     "hex": "#ffffff"
+    },
+    {
+     "name": "Red (Rojo)",
+     "img": "",
+     "hex": "#d40d16"
+    },
+    {
+     "name": "Royal Blue (Azul Rey)",
+     "img": "",
+     "hex": "#2449a0"
+    },
+    {
+     "name": "Navy Blue (Azul Marino)",
+     "img": "",
+     "hex": "#16213a"
+    },
+    {
+     "name": "Charcoal (Carbón)",
+     "img": "",
+     "hex": "#333"
+    },
+    {
+     "name": "Black (Negro)",
+     "img": "",
+     "hex": "#1b1b1b"
+    }
+   ],
+   "order": 54,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-20-oz",
+   "name": "Termo 20 oz",
+   "category": "Termos",
+   "image": "img/termo-20-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 245.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 196.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 160.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanco",
+     "img": "img/termo-20-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/termo-20-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Marino",
+     "img": "img/termo-20-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul rey",
+     "img": "img/termo-20-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Aqua",
+     "img": "img/termo-20-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Amarillo",
+     "img": "img/termo-20-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/termo-20-oz-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/termo-20-oz-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Bugambilia",
+     "img": "img/termo-20-oz-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Naranja",
+     "img": "img/termo-20-oz-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Morado",
+     "img": "img/termo-20-oz-c11.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 55,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-30-oz",
+   "name": "Termo 30 oz",
+   "category": "Termos",
+   "image": "img/termo-30-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 259.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 207.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 169.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Marino",
+     "img": "img/termo-30-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/termo-30-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/termo-30-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/termo-30-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Aqua",
+     "img": "img/termo-30-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Bugambilia",
+     "img": "img/termo-30-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/termo-30-oz-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Naranja",
+     "img": "img/termo-30-oz-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/termo-30-oz-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Silver",
+     "img": "img/termo-30-oz-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Amarillo",
+     "img": "img/termo-30-oz-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Trébol",
+     "img": "img/termo-30-oz-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Morado",
+     "img": "img/termo-30-oz-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/termo-30-oz-c14.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 56,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "skinny-20-oz",
+   "name": "Skinny 20 oz",
+   "category": "Termos",
+   "image": "img/skinny-20-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 239.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 224.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 184.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/skinny-20-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Dorado",
+     "img": "img/skinny-20-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/skinny-20-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/skinny-20-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/skinny-20-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Aqua",
+     "img": "img/skinny-20-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/skinny-20-oz-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Silver",
+     "img": "img/skinny-20-oz-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 57,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "vino-12-oz",
+   "name": "Vino 12 oz",
+   "category": "Termos",
+   "image": "img/vino-12-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 226.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 180.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 148.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanco",
+     "img": "img/vino-12-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/vino-12-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/vino-12-oz-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 58,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "vino-10-oz",
+   "name": "Vino 10 oz",
+   "category": "Termos",
+   "image": "img/vino-10-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 215.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 172.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 140.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanco",
+     "img": "img/vino-10-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/vino-10-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Elefante",
+     "img": "img/vino-10-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pathe",
+     "img": "img/vino-10-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Greige",
+     "img": "img/vino-10-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Crema",
+     "img": "img/vino-10-oz-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 59,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-ceramico-10-oz",
+   "name": "Termo Cerámico 10 oz",
+   "category": "Termos",
+   "image": "img/termo-ceramico-10-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 270.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 216.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 176.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanco",
+     "img": "img/termo-ceramico-10-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/termo-ceramico-10-oz-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 60,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "vino-16-oz",
+   "name": "Vino 16 oz",
+   "category": "Termos",
+   "image": "img/vino-16-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 217.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 174.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 142.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Beige",
+     "img": "img/vino-16-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Menta",
+     "img": "img/vino-16-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Morado",
+     "img": "img/vino-16-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pink",
+     "img": "img/vino-16-oz-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 61,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-de-viaje-30-oz",
+   "name": "Termo de Viaje 30 oz",
+   "category": "Termos",
+   "image": "img/termo-de-viaje-30-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 311.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 249.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 203.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Crema",
+     "img": "img/termo-de-viaje-30-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Elefante",
+     "img": "img/termo-de-viaje-30-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Greige",
+     "img": "img/termo-de-viaje-30-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pathe",
+     "img": "img/termo-de-viaje-30-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/termo-de-viaje-30-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/termo-de-viaje-30-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/termo-de-viaje-30-oz-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/termo-de-viaje-30-oz-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 62,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-de-viaje-40-oz",
+   "name": "Termo de Viaje 40 oz",
+   "category": "Termos",
+   "image": "img/termo-de-viaje-40-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 344.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 275.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 225.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Crema",
+     "img": "img/termo-de-viaje-40-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Elefante",
+     "img": "img/termo-de-viaje-40-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Greige",
+     "img": "img/termo-de-viaje-40-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pathe",
+     "img": "img/termo-de-viaje-40-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/termo-de-viaje-40-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/termo-de-viaje-40-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/termo-de-viaje-40-oz-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/termo-de-viaje-40-oz-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 63,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-carga-facil-40-oz",
+   "name": "Termo Carga Fácil 40 oz",
+   "category": "Termos",
+   "image": "img/termo-carga-facil-40-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 399.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 319.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 261.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azules",
+     "img": "img/termo-carga-facil-40-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Beige/Café",
+     "img": "img/termo-carga-facil-40-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro/Rosa",
+     "img": "img/termo-carga-facil-40-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde/Gris",
+     "img": "img/termo-carga-facil-40-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa/Aqua",
+     "img": "img/termo-carga-facil-40-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "",
+     "img": "img/termo-carga-facil-40-oz-c6.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 64,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-20-oz-con-asa-metalica",
+   "name": "Termo 20 oz con asa metálica",
+   "category": "Termos",
+   "image": "img/termo-20-oz-con-asa-metalica.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 294.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 235.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 193.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/termo-20-oz-con-asa-metalica-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Crema",
+     "img": "img/termo-20-oz-con-asa-metalica-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul insignia",
+     "img": "img/termo-20-oz-con-asa-metalica-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 65,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-20-oz-con-asa",
+   "name": "Termo 20 oz con asa",
+   "category": "Termos",
+   "image": "img/termo-20-oz-con-asa.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 292.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 233.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 191.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/termo-20-oz-con-asa-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Crema",
+     "img": "img/termo-20-oz-con-asa-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 66,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-sport-24-oz-con-iman",
+   "name": "Botella Sport 24 oz con imán",
+   "category": "Termos",
+   "image": "img/botella-sport-24-oz-con-iman.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 272.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 218.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 178.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/botella-sport-24-oz-con-iman-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul insignia",
+     "img": "img/botella-sport-24-oz-con-iman-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pathe",
+     "img": "img/botella-sport-24-oz-con-iman-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Pink",
+     "img": "img/botella-sport-24-oz-con-iman-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Elefante",
+     "img": "img/botella-sport-24-oz-con-iman-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde seco",
+     "img": "img/botella-sport-24-oz-con-iman-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 67,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-mate-17-oz",
+   "name": "Botella mate 17 oz",
+   "category": "Termos",
+   "image": "img/botella-mate-17-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 226.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 180.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 148.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Pistache",
+     "img": "",
+     "hex": "#7fa58a"
+    },
+    {
+     "name": "Nuez",
+     "img": "",
+     "hex": "#7d5650"
+    },
+    {
+     "name": "Gris cemento",
+     "img": "",
+     "hex": "#8d9192"
+    },
+    {
+     "name": "Lila",
+     "img": "",
+     "hex": "#b8a9e8"
+    },
+    {
+     "name": "Rosa",
+     "img": "",
+     "hex": "#efc4dc"
+    },
+    {
+     "name": "Menta",
+     "img": "",
+     "hex": "#a6cfc4"
+    },
+    {
+     "name": "Beige",
+     "img": "",
+     "hex": "#ddd2b8"
+    },
+    {
+     "name": "Rojo",
+     "img": "",
+     "hex": "#c9272c"
+    },
+    {
+     "name": "Negro",
+     "img": "",
+     "hex": "#2a2326"
+    },
+    {
+     "name": "Marino",
+     "img": "",
+     "hex": "#0d1b4f"
+    }
+   ],
+   "order": 68,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "petit-10-oz",
+   "name": "Petit 10 oz",
+   "category": "Termos",
+   "image": "img/petit-10-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 215.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 172.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 140.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanco",
+     "img": "img/petit-10-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/petit-10-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/petit-10-oz-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 69,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "cilindro-36-oz",
+   "name": "Cilindro 36 oz",
+   "category": "Termos",
+   "image": "img/cilindro-36-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 407.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 326.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 266.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/cilindro-36-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/cilindro-36-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/cilindro-36-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/cilindro-36-oz-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 70,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "porta-caguama-40-oz",
+   "name": "Porta Caguama 40 oz",
+   "category": "Termos",
+   "image": "img/porta-caguama-40-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 580.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 464.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 380.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/porta-caguama-40-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/porta-caguama-40-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/porta-caguama-40-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/porta-caguama-40-oz-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 71,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "porta-lata-14-oz",
+   "name": "Porta Lata 14 oz",
+   "category": "Termos",
+   "image": "img/porta-lata-14-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 264.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 211.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 173.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/porta-lata-14-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/porta-lata-14-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/porta-lata-14-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/porta-lata-14-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/porta-lata-14-oz-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 72,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "taza-14-oz",
+   "name": "Taza 14 oz",
+   "category": "Termos",
+   "image": "img/taza-14-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 250.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 200.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 164.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/taza-14-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/taza-14-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/taza-14-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/taza-14-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Morado",
+     "img": "img/taza-14-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/taza-14-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco Shine (Sublimable)",
+     "img": "img/taza-14-oz-c8.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 73,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-acero-17-oz",
+   "name": "Botella Acero 17 oz",
+   "category": "Termos",
+   "image": "img/botella-acero-17-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 259.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 207.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 169.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul",
+     "img": "img/botella-acero-17-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/botella-acero-17-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/botella-acero-17-oz-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 74,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "licorera-8-5-oz",
+   "name": "Licorera 8.5 oz",
+   "category": "Termos",
+   "image": "img/licorera-8-5-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 275.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 220.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 180.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/licorera-8-5-oz-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 75,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-eco-con-asa-20-oz",
+   "name": "Botella Eco con asa 20 oz",
+   "category": "Termos",
+   "image": "img/botella-eco-con-asa-20-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 127.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 101.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 83.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Silver",
+     "img": "img/botella-eco-con-asa-20-oz-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 76,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-eco-con-tapa-de-bambu-con-asa-20-oz",
+   "name": "Botella Eco con tapa de bambú con asa 20 oz",
+   "category": "Termos",
+   "image": "img/botella-eco-con-tapa-de-bambu-con-asa-20-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 135.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 108.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 88.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/botella-eco-con-tapa-de-bambu-con-asa-20-oz-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 77,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-eco-cantimplora-con-argolla-de-16-oz",
+   "name": "Botella Eco cantimplora con argolla de 16 oz",
+   "category": "Termos",
+   "image": "img/botella-eco-cantimplora-con-argolla-de-16-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 127.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 101.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 83.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/botella-eco-cantimplora-con-argolla-de-16-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/botella-eco-cantimplora-con-argolla-de-16-oz-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 78,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "water-bottle-40-oz",
+   "name": "Water Bottle 40 oz",
+   "category": "Termos",
+   "image": "img/water-bottle-40-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 418.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 334.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 274.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Rosa",
+     "img": "img/water-bottle-40-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/water-bottle-40-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Marino",
+     "img": "img/water-bottle-40-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/water-bottle-40-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Naranja",
+     "img": "img/water-bottle-40-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/water-bottle-40-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/water-bottle-40-oz-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 79,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "water-bottle-24-oz",
+   "name": "Water Bottle 24 oz",
+   "category": "Termos",
+   "image": "img/water-bottle-24-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 380.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 304.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 248.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Rosa",
+     "img": "img/water-bottle-24-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/water-bottle-24-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Marino",
+     "img": "img/water-bottle-24-oz-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/water-bottle-24-oz-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Naranja",
+     "img": "img/water-bottle-24-oz-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/water-bottle-24-oz-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/water-bottle-24-oz-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 80,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-de-cristal-con-tapa-de-bambu-16-oz-transparente",
+   "name": "Botella de cristal con tapa de bambú 16 oz Transparente",
+   "category": "Termos",
+   "image": "img/botella-de-cristal-con-tapa-de-bambu-16-oz-transparente.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 162.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 130.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 106.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Transparente",
+     "img": "img/botella-de-cristal-con-tapa-de-bambu-16-oz-transparente-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 81,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "botella-de-cristal-con-tapa-de-bambu-13-oz-transparente",
+   "name": "Botella de cristal con tapa de bambú 13 oz Transparente",
+   "category": "Termos",
+   "image": "img/botella-de-cristal-con-tapa-de-bambu-13-oz-transparente.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 149.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 119.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 97.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Transparente",
+     "img": "img/botella-de-cristal-con-tapa-de-bambu-13-oz-transparente-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 82,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "termo-shot-glass-3-oz",
+   "name": "Termo Shot Glass 3 oz",
+   "category": "Termos",
+   "image": "img/termo-shot-glass-3-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 96.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 77.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 63.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/termo-shot-glass-3-oz-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/termo-shot-glass-3-oz-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 83,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "dog-bowl-42-oz",
+   "name": "Dog Bowl 42 oz",
+   "category": "Termos",
+   "image": "img/dog-bowl-42-oz.jpg",
+   "composition": "",
+   "includes": "Grabado. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 10",
+     "price": 415.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 332.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 272.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/dog-bowl-42-oz-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/dog-bowl-42-oz-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 84,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "market-45x35x12-h60",
+   "name": "Market 45x35x12 H60",
+   "category": "Bolsas",
+   "image": "img/market-45x35x12-h60.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 20.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 18.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 16.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 14.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/market-45x35x12-h60-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco hueso",
+     "img": "img/market-45x35x12-h60-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde limón",
+     "img": "img/market-45x35x12-h60-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/market-45x35x12-h60-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Fucsia",
+     "img": "img/market-45x35x12-h60-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Marino",
+     "img": "img/market-45x35x12-h60-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul rey",
+     "img": "img/market-45x35x12-h60-c7.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Vino",
+     "img": "img/market-45x35x12-h60-c8.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Morado",
+     "img": "img/market-45x35x12-h60-c9.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gris",
+     "img": "img/market-45x35x12-h60-c10.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Naranja",
+     "img": "img/market-45x35x12-h60-c11.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Amarillo",
+     "img": "img/market-45x35x12-h60-c12.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/market-45x35x12-h60-c13.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/market-45x35x12-h60-c14.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Kaki",
+     "img": "img/market-45x35x12-h60-c15.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 85,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "jumbo-58x52x25-h70",
+   "name": "Jumbo 58x52x25 H70",
+   "category": "Bolsas",
+   "image": "img/jumbo-58x52x25-h70.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 46.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 42.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 37.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 32.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/jumbo-58x52x25-h70-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 86,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "sobre-grande-40x45",
+   "name": "Sobre Grande 40x45",
+   "category": "Bolsas",
+   "image": "img/sobre-grande-40x45.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 18.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 16.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 14.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 12.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/sobre-grande-40x45-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/sobre-grande-40x45-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/sobre-grande-40x45-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Oxford",
+     "img": "img/sobre-grande-40x45-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Beige",
+     "img": "img/sobre-grande-40x45-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 87,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "sobre-chico-30x30",
+   "name": "Sobre Chico 30x30",
+   "category": "Bolsas",
+   "image": "img/sobre-chico-30x30.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 15.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 14.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 12.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 11.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/sobre-chico-30x30-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/sobre-chico-30x30-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/sobre-chico-30x30-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/sobre-chico-30x30-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/sobre-chico-30x30-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/sobre-chico-30x30-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Beige",
+     "img": "img/sobre-chico-30x30-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 88,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "restaurant-31x30x22-h50",
+   "name": "Restaurant 31x30x22 H50",
+   "category": "Bolsas",
+   "image": "img/restaurant-31x30x22-h50.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 22.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 20.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 18.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 15.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/restaurant-31x30x22-h50-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/restaurant-31x30x22-h50-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Beige",
+     "img": "img/restaurant-31x30x22-h50-c3.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 89,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "regalo-25x35x10-h40",
+   "name": "Regalo 25x35x10 H40",
+   "category": "Bolsas",
+   "image": "img/regalo-25x35x10-h40.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 20.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 18.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 16.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 14.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/regalo-25x35x10-h40-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/regalo-25x35x10-h40-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul rey",
+     "img": "img/regalo-25x35x10-h40-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/regalo-25x35x10-h40-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/regalo-25x35x10-h40-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 90,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "morral-36x46",
+   "name": "Morral 36x46",
+   "category": "Bolsas",
+   "image": "img/morral-36x46.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 29.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 26.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 23.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 20.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/morral-36x46-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul rey",
+     "img": "img/morral-36x46-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 91,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "expo-32x38-h55",
+   "name": "Expo 32x38 H55",
+   "category": "Bolsas",
+   "image": "img/expo-32x38-h55.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 19.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 17.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 15.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 13.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/expo-32x38-h55-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 92,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "zapatera-35x25x10-h40",
+   "name": "Zapatera 35x25x10 H40",
+   "category": "Bolsas",
+   "image": "img/zapatera-35x25x10-h40.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 19.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 17.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 15.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 13.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul rey",
+     "img": "img/zapatera-35x25x10-h40-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/zapatera-35x25x10-h40-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/zapatera-35x25x10-h40-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/zapatera-35x25x10-h40-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/zapatera-35x25x10-h40-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 93,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "boutique-28x24x8",
+   "name": "Boutique 28x24x8",
+   "category": "Bolsas",
+   "image": "img/boutique-28x24x8.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 14.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 13.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 11.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 10.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Blanco",
+     "img": "img/boutique-28x24x8-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul Rey",
+     "img": "img/boutique-28x24x8-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/boutique-28x24x8-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/boutique-28x24x8-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/boutique-28x24x8-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 94,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "metalica-45x35x12-h60",
+   "name": "Metálica 45x35x12 H60",
+   "category": "Bolsas",
+   "image": "img/metalica-45x35x12-h60.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 28.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 25.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 22.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 19.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Silver",
+     "img": "img/metalica-45x35x12-h60-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Gold",
+     "img": "img/metalica-45x35x12-h60-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/metalica-45x35x12-h60-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/metalica-45x35x12-h60-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Marino",
+     "img": "img/metalica-45x35x12-h60-c5.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 95,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "manta-40x45-h65",
+   "name": "Manta 40x45 H65",
+   "category": "Bolsas",
+   "image": "img/manta-40x45-h65.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 59.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 54.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 47.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 41.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/manta-40x45-h65-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 96,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "expo-g-40x40-h60",
+   "name": "Expo G 40x40 H60",
+   "category": "Bolsas",
+   "image": "img/expo-g-40x40-h60.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 19.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 17.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 15.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 13.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Negro",
+     "img": "img/expo-g-40x40-h60-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Blanco",
+     "img": "img/expo-g-40x40-h60-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 97,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "mezclilla-38x45x59x270",
+   "name": "Mezclilla 38x45x59x270",
+   "category": "Bolsas",
+   "image": "img/mezclilla-38x45x59x270.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 81.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 74.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 65.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 56.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Indigo",
+     "img": "img/mezclilla-38x45x59x270-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 98,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "colombia-38x45x59x270",
+   "name": "Colombia 38x45x59x270",
+   "category": "Bolsas",
+   "image": "img/colombia-38x45x59x270.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 44.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 40.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 35.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 30.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul",
+     "img": "img/colombia-38x45x59x270-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Beige",
+     "img": "img/colombia-38x45x59x270-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/colombia-38x45x59x270-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Oxford",
+     "img": "img/colombia-38x45x59x270-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 99,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "shoebag-grande-30x40",
+   "name": "Shoebag Grande 30x40",
+   "category": "Bolsas",
+   "image": "img/shoebag-grande-30x40.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 14.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 12.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 11.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 9.0
+    }
+   ],
+   "colors": [],
+   "order": 100,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "shoebag-grande-30x40-2",
+   "name": "Shoebag Chica 19x34",
+   "category": "Bolsas",
+   "image": "img/shoebag-grande-30x40-2.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 12.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 11.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 10.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 8.0
+    }
+   ],
+   "colors": [],
+   "order": 101,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "totebag-de-manta-40x36",
+   "name": "Totebag de Manta 40x36",
+   "category": "Bolsas",
+   "image": "img/totebag-de-manta-40x36.jpg",
+   "composition": "",
+   "includes": "Serigrafía 1 tinta 1 cara. Área: 15 x15 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 113.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 90.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+500",
+     "price": 79.0
+    },
+    {
+     "name": "Especial",
+     "qty": "+1000",
+     "price": 68.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Natural",
+     "img": "img/totebag-de-manta-40x36-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 102,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "gorra-modelo-1",
+   "name": "Gorra Modelo 1",
+   "category": "Gorras",
+   "image": "img/gorra-modelo-1.jpg",
+   "composition": "",
+   "includes": "1 bordado o DTF textil",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 150.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 125.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 100.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/gorra-modelo-1-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 103,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "gorra-modelo-1-b",
+   "name": "Gorra Modelo 1 Bordado 3D",
+   "category": "Gorras",
+   "image": "img/gorra-modelo-1-b.jpg",
+   "composition": "",
+   "includes": "1 bordado 3D",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 165.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 140.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 115.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/gorra-modelo-1-b-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 104,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "libreta-mini-a6",
+   "name": "Libreta Mini A6",
+   "category": "Libretas",
+   "image": "img/libreta-mini-a6.jpg",
+   "composition": "",
+   "includes": "Grabado o serigrafía a 1 tinta. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 67.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 63.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 54.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Azul",
+     "img": "img/libreta-mini-a6-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Grey",
+     "img": "img/libreta-mini-a6-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Café",
+     "img": "img/libreta-mini-a6-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rojo",
+     "img": "img/libreta-mini-a6-c4.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Negro",
+     "img": "img/libreta-mini-a6-c5.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Verde",
+     "img": "img/libreta-mini-a6-c6.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Rosa",
+     "img": "img/libreta-mini-a6-c7.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 105,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "libreta-pasta-dura",
+   "name": "Libreta Pasta Dura",
+   "category": "Libretas",
+   "image": "img/libreta-pasta-dura.jpg",
+   "composition": "",
+   "includes": "Grabado o serigrafía a 1 tinta. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 108.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 100.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 84.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Púrpura",
+     "img": "img/libreta-pasta-dura-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Vino",
+     "img": "img/libreta-pasta-dura-c2.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Aqua",
+     "img": "img/libreta-pasta-dura-c3.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Champagne",
+     "img": "img/libreta-pasta-dura-c4.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 106,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "kit-libreta-pluma",
+   "name": "Kit Libreta + Pluma",
+   "category": "Libretas",
+   "image": "img/kit-libreta-pluma.jpg",
+   "composition": "",
+   "includes": "Grabado o serigrafía a 1 tinta. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 178.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 162.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 142.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/kit-libreta-pluma-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 107,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "libreta-pasta-bambu",
+   "name": "Libreta Pasta Bambú",
+   "category": "Libretas",
+   "image": "img/libreta-pasta-bambu.jpg",
+   "composition": "",
+   "includes": "Grabado o serigrafía a 1 tinta. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 180.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 165.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 136.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "",
+     "img": "img/libreta-pasta-bambu-c1.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 108,
+   "badge": "",
+   "status": "visible"
+  },
+  {
+   "id": "libreta-premium",
+   "name": "Libreta Premium",
+   "category": "Libretas",
+   "image": "img/libreta-premium.jpg",
+   "composition": "",
+   "includes": "Grabado o serigrafía a 1 tinta. Área: 7 x 7 cm",
+   "tiers": [
+    {
+     "name": "Menudeo",
+     "qty": "Mínimo 20",
+     "price": 108.0
+    },
+    {
+     "name": "Mayoreo",
+     "qty": "+50",
+     "price": 100.0
+    },
+    {
+     "name": "Empresarial",
+     "qty": "+250",
+     "price": 84.0
+    }
+   ],
+   "colors": [
+    {
+     "name": "Café",
+     "img": "img/libreta-premium-c1.jpg",
+     "hex": ""
+    },
+    {
+     "name": "Azul",
+     "img": "img/libreta-premium-c2.jpg",
+     "hex": ""
+    }
+   ],
+   "order": 109,
+   "badge": "",
+   "status": "visible"
+  }
+ ],
+ "settings": {
+  "brand": "Sultán Promocionales",
+  "collection": "Colección 2027",
+  "contact": "Carlos Aguilera Arroyo",
+  "email": "sultanpromocionales@gmail.com",
+  "whatsapp": "523322545649",
+  "whatsappLabel": "33 2254 5649",
+  "instagram": "sultanpromocionales",
+  "tiktok": "sultanpromocionales",
+  "facebook": "sultanpromocionales",
+  "stores": [
+   "Guadalajara",
+   "CDMX",
+   "Monterrey",
+   "León",
+   "Torreón",
+   "Culiacán",
+   "Zamora"
+  ],
+  "note": "Todos los precios son + IVA. Precio especial en compras mayores a 1000 piezas."
+ }
+}

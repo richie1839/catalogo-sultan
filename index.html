@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sultán Promocionales · Catálogo 2027</title>
+<meta name="claude:search" content="Catálogo digital de productos promocionales: ropa, termos, bolsas, gorras y libretas personalizables. Se navega por categorías, se busca por nombre o color y cada producto abre una ficha con fotos por color, precios por volumen y botón para cotizar por WhatsApp. Estilo tienda en línea con fondo azul marino y tarjetas blancas.">
+<meta name="description" content="Catálogo digital de Sultán Promocionales: ropa, termos, bolsas, gorras y libretas personalizadas con tu logo. Precios por volumen y colores disponibles.">
+<meta property="og:title" content="Sultán Promocionales · Catálogo 2027">
+<meta property="og:description" content="Ropa, termos, bolsas, gorras y libretas personalizadas con tu logo.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="img/logo-navy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#" class="brand" aria-label="Inicio"><img src="img/logo-white.png" alt="Sultán Promocionales"></a>
+    <label class="search"><span class="sr">Buscar</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Buscar producto, color o material" autocomplete="off">
+    </label>
+    <a id="waTop" class="btn wa" target="_blank" rel="noopener">Cotizar</a>
+  </div>
+  <nav class="cats"><div class="wrap scroll" id="cats"></div></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="kicker" id="coll">Colección 2027</p>
+      <h1>Tu marca en todo lo que tus clientes usan.</h1>
+      <p class="lead">Ropa, termos, bolsas, gorras y libretas personalizadas con bordado, DTF, grabado o serigrafía. Precios por volumen desde 10 piezas.</p>
+      <div class="hero-cta"><a href="#catalogo" class="btn light">Ver catálogo</a><a id="waHero" class="btn wa" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></div>
+    </div>
+    <div class="hero-pics" id="heroPics" aria-hidden="true"></div>
+  </div>
+</section>
+
+<main id="catalogo" class="wrap">
+  <p id="status" class="status">Cargando catálogo…</p>
+  <div id="list"></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><img src="img/logo-white.png" alt="Sultán Promocionales" class="foot-logo"></div>
+    <div><h3>Contacto</h3><p id="fContact"></p></div>
+    <div><h3>Nuestras tiendas</h3><p id="fStores"></p></div>
+    <div><h3>Redes</h3><p id="fSocial"></p></div>
+  </div>
+  <p class="wrap fine" id="fNote"></p>
+</footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="x" id="mClose" aria-label="Cerrar">×</button>
+    <div class="m-grid">
+      <div class="m-pic"><img id="mImg" alt=""><span id="mBadge" class="badge" hidden></span></div>
+      <div class="m-info">
+        <p class="m-cat" id="mCat"></p>
+        <h2 id="mName"></h2>
+        <p class="m-color" id="mColorName"></p>
+        <div class="swatches" id="mSw"></div>
+        <table class="tiers"><thead><tr><th>Lista</th><th>Piezas</th><th>Precio por pieza</th></tr></thead><tbody id="mTiers"></tbody></table>
+        <p class="m-note" id="mNote"></p>
+        <dl class="m-specs" id="mSpecs"></dl>
+        <a id="mWa" class="btn wa big" target="_blank" rel="noopener">Cotizar este producto por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
